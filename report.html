@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SWDSMS - Report Incident</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>School-Wide Discipline and Safety Monitoring System</h1>
+<h2>Anonymous Incident Report</h2>
+
+<div class="login-container"> <label>Student Name (Optional)</label><br>
+  <input type="text" id="studentName" placeholder="Enter student name"><br><br>
+
+  <label>Grade & Section</label><br>
+  <input type="text" id="gradeSection" placeholder="e.g. Grade 10 - Alpha"><br><br>
+
+  <label>Incident Type</label><br>
+  <select id="incidentType" style="width: 100%; padding: 8px; margin-bottom: 15px;">
+    <option value="Bullying">Bullying</option>
+    <option value="Language">Offensive Language</option>
+    <option value="Digital Misuse">Digital Misuse</option>
+  </select><br>
+
+  <label>Description</label><br>
+  <textarea id="description" placeholder="Describe what happened" rows="4" style="width: 100%;"></textarea><br><br>
+
+  <label>Date of Incident</label><br>
+  <input type="date" id="incidentDate"><br><br>
+
+  <button type="button" id="reportBtn" onclick="submitReport()">Submit Report</button>
+</div>
+
+<p>
+  <a href="index.html">Back to Login</a>
+</p>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="report.js"></script>
+
+</body>
+</html>

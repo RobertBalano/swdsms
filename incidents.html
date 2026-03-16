@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Incident Reports</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" style="max-width: 900px;"> <h2>Incident Reports</h2>
+
+  <label>Search by Student Name</label><br>
+  <input type="text" id="searchInput" placeholder="Type a name to filter..." onkeyup="filterTable()"><br><br>
+
+  <table id="incidentsTable">
+    <thead>
+      <tr>
+        <th>Student Name</th>
+        <th>Grade / Section</th>
+        <th>Incident Type</th>
+        <th>Description</th>
+        <th>Date</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody">
+      </tbody>
+  </table>
+
+  <p style="margin-top: 20px;">
+    <a href="dashboard.html">Back to Dashboard</a>
+  </p>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="incidents.js"></script>
+
+</body>
+</html>

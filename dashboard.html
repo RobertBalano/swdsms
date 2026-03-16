@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SWDSMS Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>SWDSMS Dashboard</h2>
+
+  <div class="stats-card">
+    <p>Total Incidents: <strong id="totalCount">0</strong></p>
+  </div>
+
+  <hr style="border: 1px solid #1b5e20;">
+
+  <h3>Incidents by Type:</h3>
+  <ul>
+    <li>Bullying: <span id="countBullying">0</span></li>
+    <li>Language: <span id="countLanguage">0</span></li>
+    <li>Digital Misuse: <span id="countDigital">0</span></li>
+  </ul>
+
+  <p>
+    <a href="incidents.html" class="button-link">View Detailed Incident Reports</a>
+  </p>
+  
+  <button onclick="logout()">Logout</button>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>
